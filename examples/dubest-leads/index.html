@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr" data-lang="fr"
+      data-title-fr="Dubest : des pistes qui arrivent seules — Exemple · strAI.ca"
+      data-title-en="Dubest: leads that arrive on their own — Example · strAI.ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('strai-theme')||'dark')}catch(e){}</script>
+  <title>Dubest : des pistes qui arrivent seules — Exemple · strAI.ca</title>
+  <meta name="description" id="meta-desc"
+    data-desc-fr="Comment un entrepreneur en rénovation reçoit ses demandes du site Web et les appels d'offres publics de sa région déjà triés, classés dans Notion, prêts pour une décision humaine."
+    data-desc-en="How a renovation contractor gets website requests and his region's public tenders already sorted and filed in Notion, ready for a human decision."
+    content="Comment un entrepreneur en rénovation reçoit ses demandes du site Web et les appels d'offres publics de sa région déjà triés, classés dans Notion, prêts pour une décision humaine.">
+  <meta property="og:title" content="Dubest: leads that arrive on their own — Example · strAI.ca">
+  <meta property="og:description" content="Website requests and public tenders, already sorted and filed, ready for a human decision.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://strai.ca/examples/dubest-leads/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+
+<span class="stray" aria-hidden="true">&#x1F43E;</span>
+
+<!-- ====== NAV ====== -->
+<nav id="nav">
+  <div class="nav-inner">
+    <a href="/" class="logo" id="logo">
+      <svg viewBox="0 0 48 34" aria-hidden="true">
+        <g style="fill:var(--accent)">
+          <rect x="0" y="12" width="9" height="22" rx="4.5"></rect>
+          <rect x="13" y="0" width="9" height="34" rx="4.5"></rect>
+          <rect x="26" y="6" width="9" height="28" rx="4.5"></rect>
+          <rect x="39" y="18" width="9" height="16" rx="4.5" style="fill:var(--accent-2)"></rect>
+        </g>
+      </svg>
+      <span>str<span class="ai">AI</span><span class="ca">.ca</span></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/#capabilities" data-fr="Résultats" data-en="Outcomes">Résultats</a></li>
+      <li><a href="/#examples" data-fr="Exemples" data-en="Examples">Exemples</a></li>
+      <li><a href="/#assessment" data-fr="Diagnostic" data-en="Assessment">Diagnostic</a></li>
+      <li><a href="/#forfaits" data-fr="Forfaits" data-en="Packages">Forfaits</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Basculer le thème clair ou sombre" title="Thème clair / sombre">
+        <span class="tt-track">
+          <svg class="tt-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="tt-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <span class="tt-thumb"></span>
+        </span>
+      </button>
+      <button class="lang-btn" id="lang-btn">EN</button>
+      <a href="/#contact" class="btn btn-primary" data-fr="Contacter" data-en="Contact">Contacter</a>
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobile-menu">
+  <a href="/#capabilities" data-fr="Résultats" data-en="Outcomes">Résultats</a>
+  <a href="/#examples" data-fr="Exemples" data-en="Examples">Exemples</a>
+  <a href="/#assessment" data-fr="Diagnostic" data-en="Assessment">Diagnostic</a>
+  <a href="/#forfaits" data-fr="Forfaits" data-en="Packages">Forfaits</a>
+  <a href="/#contact" data-fr="Contact" data-en="Contact">Contact</a>
+</div>
+
+<!-- ====== SUBHERO ====== -->
+<header class="subhero" style="view-transition-name:card-dubest-leads">
+  <div class="container narrow">
+    <a href="/#examples" class="back-link" data-fr="← Tous les exemples" data-en="← All examples">← Tous les exemples</a>
+    <p class="eyebrow" data-fr="Entrepreneur général · en ligne" data-en="General contractor · live">Entrepreneur général · en ligne</p>
+    <h1 style="view-transition-name:title-dubest-leads" data-fr="Des pistes qui arrivent seules." data-en="Leads that arrive on their own.">Des pistes qui arrivent seules.</h1>
+    <p class="subhero-sub" data-fr="Les Entreprises Dubest, un entrepreneur général du Haut-Saint-Laurent, recevait ses occasions d'affaires par trop de portes : le formulaire du site, les courriels, les appels d'offres publics à chercher municipalité par municipalité. strAI a construit deux veilleurs qui font le tri à sa place et déposent le résultat au même endroit, pour que le temps de l'entrepreneur aille aux soumissions, pas à la recherche." data-en="Les Entreprises Dubest, a general contractor in the Haut-Saint-Laurent, was getting its business opportunities through too many doors: the website form, emails, public tenders to look up town by town. strAI built two watchers that do the sorting for him and drop the result in one place, so the contractor's time goes into quotes, not into searching.">Les Entreprises Dubest, un entrepreneur général du Haut-Saint-Laurent, recevait ses occasions d'affaires par trop de portes : le formulaire du site, les courriels, les appels d'offres publics à chercher municipalité par municipalité. strAI a construit deux veilleurs qui font le tri à sa place et déposent le résultat au même endroit, pour que le temps de l'entrepreneur aille aux soumissions, pas à la recherche.</p>
+    <div class="subhero-actions">
+      <a href="/#contact" class="btn btn-primary" data-fr="Discuter d'un projet semblable" data-en="Discuss a similar project">Discuter d'un projet semblable</a>
+      <a href="https://www.lesentreprisesdubestinc.com" target="_blank" rel="noopener" class="btn btn-ghost" data-fr="Voir le site de Dubest ↗" data-en="See Dubest's site ↗">Voir le site de Dubest ↗</a>
+    </div>
+  </div>
+</header>
+
+<!-- ====== BODY ====== -->
+<main class="example-body">
+  <div class="container narrow">
+
+    <div class="ex-block gs-reveal">
+      <h2 data-fr="Le problème" data-en="The problem">Le problème</h2>
+      <p data-fr="Pour une petite entreprise de construction, les occasions ne manquent pas; c'est le temps de les voir qui manque. Une demande de soumission arrive un soir et attend jusqu'au lendemain. Les appels d'offres publics sont sur le SEAO, mais le site n'offre pas de recherche par région : il faut vérifier une municipalité à la fois, et une occasion qui ferme vendredi est découverte lundi." data-en="For a small construction company, opportunities aren't the problem; time to see them is. A quote request comes in one evening and waits until the next day. Public tenders are on SEAO, but the site has no search by region: you check one town at a time, and an opportunity that closes on Friday gets found on Monday.">Pour une petite entreprise de construction, les occasions ne manquent pas; c'est le temps de les voir qui manque. Une demande de soumission arrive un soir et attend jusqu'au lendemain. Les appels d'offres publics sont sur le SEAO, mais le site n'offre pas de recherche par région : il faut vérifier une municipalité à la fois, et une occasion qui ferme vendredi est découverte lundi.</p>
+    </div>
+
+    <div class="ex-block gs-reveal">
+      <h2 data-fr="Veilleur 1 : les demandes du site Web" data-en="Watcher 1: website requests">Veilleur 1 : les demandes du site Web</h2>
+      <p data-fr="Chaque demande envoyée par le formulaire du site devient, en quelques secondes, un dossier qu'on peut suivre." data-en="Every request sent through the website form becomes, within seconds, a file that can be followed.">Chaque demande envoyée par le formulaire du site devient, en quelques secondes, un dossier qu'on peut suivre.</p>
+      <div class="flow">
+        <div class="flow-step"><span class="fs-num">01</span><span data-fr="Le formulaire envoie la demande; elle est authentifiée pour écarter les envois automatisés." data-en="The form sends the request; it's authenticated to keep automated submissions out.">Le formulaire envoie la demande; elle est authentifiée pour écarter les envois automatisés.</span></div>
+        <div class="flow-step"><span class="fs-num">02</span><span data-fr="Un courriel arrive à l'adresse réservée aux nouveaux clients, avec le nom, le type de travaux et la municipalité dans l'objet." data-en="An email lands in the address reserved for new clients, with the name, type of work and town in the subject line.">Un courriel arrive à l'adresse réservée aux nouveaux clients, avec le nom, le type de travaux et la municipalité dans l'objet.</span></div>
+        <div class="flow-step"><span class="fs-num">03</span><span data-fr="S'il s'agit d'une demande de soumission (et non d'une candidature), une fiche client est créée dans Notion." data-en="If it's a quote request (and not a job application), a client record is created in Notion.">S'il s'agit d'une demande de soumission (et non d'une candidature), une fiche client est créée dans Notion.</span></div>
+        <div class="flow-step human"><span class="fs-num">04</span><span data-fr="L'entrepreneur appelle et décide de la suite — étape humaine." data-en="The contractor calls and decides what happens next — the human step.">L'entrepreneur appelle et décide de la suite — étape humaine.</span></div>
+      </div>
+    </div>
+
+    <div class="ex-block gs-reveal">
+      <h2 data-fr="Veilleur 2 : les appels d'offres publics" data-en="Watcher 2: public tenders">Veilleur 2 : les appels d'offres publics</h2>
+      <p data-fr="Chaque semaine, le veilleur parcourt le SEAO, le système d'appels d'offres du gouvernement du Québec, à la recherche des noms de municipalités et de MRC du territoire desservi." data-en="Every week the watcher goes through SEAO, the Québec government's tender system, looking for the names of the towns and regional counties in the service area.">Chaque semaine, le veilleur parcourt le SEAO, le système d'appels d'offres du gouvernement du Québec, à la recherche des noms de municipalités et de MRC du territoire desservi.</p>
+      <div class="flow">
+        <div class="flow-step"><span class="fs-num">01</span><span data-fr="Les nouveaux avis qui touchent le territoire sont repérés à partir d'une liste de mots-clés : municipalités, MRC, organismes." data-en="New notices that touch the territory are picked out using a keyword list: towns, regional counties, organizations.">Les nouveaux avis qui touchent le territoire sont repérés à partir d'une liste de mots-clés : municipalités, MRC, organismes.</span></div>
+        <div class="flow-step"><span class="fs-num">02</span><span data-fr="Chaque avis est classé dans Notion avec l'acheteur, la catégorie, la date de publication, la date de fermeture et le lien." data-en="Each notice is filed in Notion with the buyer, category, publication date, closing date and link.">Chaque avis est classé dans Notion avec l'acheteur, la catégorie, la date de publication, la date de fermeture et le lien.</span></div>
+        <div class="flow-step"><span class="fs-num">03</span><span data-fr="Une vue « À traiter » les trie par date de fermeture : le plus urgent en haut." data-en="A “To review” view sorts them by closing date: the most urgent on top.">Une vue « À traiter » les trie par date de fermeture : le plus urgent en haut.</span></div>
+        <div class="flow-step human"><span class="fs-num">04</span><span data-fr="L'entrepreneur coche ce qui est pertinent et décide où soumissionner — étape humaine." data-en="The contractor ticks what's relevant and decides where to bid — the human step.">L'entrepreneur coche ce qui est pertinent et décide où soumissionner — étape humaine.</span></div>
+      </div>
+    </div>
+
+    <div class="ex-block gs-reveal">
+      <h2 data-fr="En chiffres" data-en="By the numbers">En chiffres</h2>
+      <div class="ex-stats">
+        <div class="ex-stat"><span class="ex-stat-v" data-fr="14" data-en="14">14</span><span class="ex-stat-l" data-fr="appels d'offres du territoire repérés et classés en quatre semaines" data-en="tenders in the territory found and filed in four weeks">appels d'offres du territoire repérés et classés en quatre semaines</span></div>
+        <div class="ex-stat"><span class="ex-stat-v" data-fr="3" data-en="3">3</span><span class="ex-stat-l" data-fr="jugés pertinents par l'entrepreneur" data-en="marked relevant by the contractor">jugés pertinents par l'entrepreneur</span></div>
+        <div class="ex-stat"><span class="ex-stat-v" data-fr="22" data-en="22">22</span><span class="ex-stat-l" data-fr="municipalités, MRC et organismes surveillés" data-en="towns, regional counties and organizations watched">municipalités, MRC et organismes surveillés</span></div>
+      </div>
+      <p class="ex-note" data-fr="Du 23 novembre au 21 décembre 2026. Le veilleur ne décide rien : il met chaque avis devant la bonne personne, avant la date de fermeture." data-en="November 23 to December 21, 2026. The watcher decides nothing: it puts each notice in front of the right person, before the closing date.">Du 23 novembre au 21 décembre 2026. Le veilleur ne décide rien : il met chaque avis devant la bonne personne, avant la date de fermeture.</p>
+    </div>
+
+    <div class="ex-block gs-reveal">
+      <h2 data-fr="Ce qui reste humain" data-en="What stays human">Ce qui reste humain</h2>
+      <ul>
+        <li data-fr="Choisir qui rappeler en premier, et quoi dire." data-en="Choosing who to call back first, and what to say.">Choisir qui rappeler en premier, et quoi dire.</li>
+        <li data-fr="Décider de soumissionner ou non, et à quel prix." data-en="Deciding whether to bid, and at what price.">Décider de soumissionner ou non, et à quel prix.</li>
+        <li data-fr="Aucun courriel n'est envoyé à un client sans avoir été relu." data-en="No email goes to a client without being read first.">Aucun courriel n'est envoyé à un client sans avoir été relu.</li>
+      </ul>
+    </div>
+
+    <div class="ex-block gs-reveal">
+      <h2 data-fr="Ce que ce modèle offre à votre organisation" data-en="What this pattern gives your organization">Ce que ce modèle offre à votre organisation</h2>
+      <p data-fr="Un veilleur, c'est une vérification qui revient à heure fixe et qui ne dépend de la mémoire de personne. Le même principe sert ailleurs : les appels de projets et dates de dépôt pour un OBNL, les nouveaux avis Google pour un commerce, les échéances de permis pour un entrepreneur." data-en="A watcher is a check that comes back on schedule and depends on nobody's memory. The same idea works elsewhere: funding calls and filing deadlines for a non-profit, new Google reviews for a shop, permit deadlines for a contractor.">Un veilleur, c'est une vérification qui revient à heure fixe et qui ne dépend de la mémoire de personne. Le même principe sert ailleurs : les appels de projets et dates de dépôt pour un OBNL, les nouveaux avis Google pour un commerce, les échéances de permis pour un entrepreneur.</p>
+      <p class="ex-offer" data-fr="C'est la base de notre <strong>accompagnement mensuel</strong> : un veilleur qui tourne chaque semaine, entretenu pour vous." data-en="This is the basis of our <strong>monthly support</strong>: a watcher that runs every week, maintained for you.">C'est la base de notre <strong>accompagnement mensuel</strong> : un veilleur qui tourne chaque semaine, entretenu pour vous.</p>
+    </div>
+
+  </div>
+</main>
+
+<!-- ====== CTA ====== -->
+<section class="example-cta">
+  <div class="container narrow">
+    <h2 data-fr="Des occasions qui arrivent trop tard?" data-en="Opportunities that show up too late?">Des occasions qui arrivent trop tard?</h2>
+    <p data-fr="Dites-nous où vos occasions se cachent — un site, une boîte courriel, un registre public — et nous vous montrons ce qu'un veilleur trouverait chez vous." data-en="Tell us where your opportunities hide — a website, an inbox, a public register — and we'll show you what a watcher would find for you.">Dites-nous où vos occasions se cachent — un site, une boîte courriel, un registre public — et nous vous montrons ce qu'un veilleur trouverait chez vous.</p>
+    <a href="/#contact" class="btn btn-primary" data-fr="Réserver un appel de 30 minutes" data-en="Book a 30-minute call">Réserver un appel de 30 minutes</a>
+    <a href="/#examples" class="btn btn-ghost" data-fr="Voir les autres exemples" data-en="See the other examples">Voir les autres exemples</a>
+  </div>
+</section>
+
+<!-- ====== FOOTER ====== -->
+<footer>
+  <div class="container">
+    <div class="footer-row">
+      <span class="footer-logo">
+        <svg viewBox="0 0 48 34" aria-hidden="true">
+          <g style="fill:var(--accent)">
+            <rect x="0" y="12" width="9" height="22" rx="4.5"></rect>
+            <rect x="13" y="0" width="9" height="34" rx="4.5"></rect>
+            <rect x="26" y="6" width="9" height="28" rx="4.5"></rect>
+            <rect x="39" y="18" width="9" height="16" rx="4.5" style="fill:var(--accent-2)"></rect>
+          </g>
+        </svg>
+        <span>str<span class="ai">AI</span></span>
+      </span>
+      <div class="footer-sdm">
+        <span data-fr="Une initiative de" data-en="An initiative by">Une initiative de</span>
+        <a href="https://www.straydogmedia.ca" target="_blank" rel="noopener"> Stray Dog Media &#x1F43E;</a>
+      </div>
+      <div data-fr="&copy; 2026 strAI.ca &middot; Ormstown, Québec" data-en="&copy; 2026 strAI.ca &middot; Ormstown, Quebec">&copy; 2026 strAI.ca &middot; Ormstown, Québec</div>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/app.js" defer></script>
+</body>
+</html>

@@ -1,6 +1,51 @@
 # SESSION_HANDOFF — strAI.ca
 
-**Last session:** 2026-10-25
+**Last session:** 2026-12-21
+
+## 2026-12-21 — Examples reworked: Seneca featured, four examples, OrmstownGPT retired
+
+Jesse's call (2026-12-21): four examples, Seneca OS as the featured top-tier card; the Observer
+pipeline and the Ledger combined into one page; the SEAO scan added to the Dubest lead page;
+no OrmstownGPT. Framing follows the "15 Ways to Use Claude" growth report: every example ends with
+one verified figure and names the offer it demonstrates (Autonomie / Momentum / monthly support).
+
+- **New** `examples/seneca/` (featured), `examples/havelock-fair/`, `examples/dubest-leads/`.
+- **Rewritten** `examples/ormstown-observer/`: pipeline section + the Ledger blocks (anchor
+  `#registre`), Ledger figures unchanged and still dated 2026-10-25.
+- **Redirects** (meta refresh + canonical + noindex): `/examples/ormstown-ledger/` →
+  `/examples/ormstown-observer/#registre`; `/examples/automation/` → `/examples/dubest-leads/`;
+  `/examples/ormstowngpt/` → `/#examples`.
+- Homepage `#examples`: featured Seneca card + three cards, each with a one-number line;
+  hero "bench" link now points at the Observer page anchor. `survey.js` EX map: seneca, dubest,
+  havelock replace ormstowngpt/automation.
+- **Added later the same day:** `examples/financement/` (find → sort → draft → you sign → track), card
+  added to the grid. Figures: 82 programs / 5 levels from the Notion "Funding Map — SDM + strAI"
+  (Dec 2026); weekly re-check = scheduled task "SDM funding watch". No application counts claimed
+  (none drafted yet). Dubest page corrected: the SEAO check runs weekly (Mon 7 AM), not daily.
+- `examples/le-boise/` (client): private bilingual report — Square daily via n8n, Search Console,
+  Business Profile, Merchant Center, GA4; reels and Canva kit hosted in it. No client sales figures on
+  the page by design. Source: Notion "🤝 Handoff — Le Boisé" (Dec 2026). **Needs Gen's OK to be named.**
+- **Transitions:** cross-document View Transitions (`@view-transition`), example card morphs
+  into its page header via `view-transition-name: card-<slug>` / `title-<slug>` (inline styles on the
+  homepage cards and each subhero/h1), amber sweep during navigation, reading-progress bar, flow
+  steps build in sequence, whole-number figures count up, pointer spotlight on cards. All gated by
+  `.fx` (added by app.js) and off for prefers-reduced-motion; without JS everything stays visible.
+- CSS: `.ex-stats`, `.ex-offer`, `.example-card.featured`, `.example-num` (appended to styles.css).
+- Brand rule: always "strAI" (lowercase s), including at sentence start.
+
+**Sources for every figure:** Seneca — run cost $0.25–0.60 and 35 skills from the Aug 2026
+worker build notes; Havelock — `claude/havelock-fair-case-study-source.md` §8 (pre-fair,
+2026-09-10; 788 = 103+80+24+70+511 checks); Dubest — SEAO Opportunities DB in Notion
+(14 rows 2026-11-23→12-21, 3 marked relevant, 22 keywords) and n8n "Dubest — Website lead
+intake" (active since 2026-12-16).
+
+**Kept off the pages on purpose:** the MRC permit scanner (built, but inactive in n8n since
+2026-07-01); any Havelock fair-day result (REPORTS tab still reads $0 with #REF! errors);
+contract value, exhibitor names, the workbook URL; the Observer's publisher (no co-branding rule).
+
+Checks: data-fr/data-en parity on all pages (index 213/213, seneca 55, havelock 54, observer 64,
+dubest 51); no duplicate ids; tags balance; 1280px + 375px no horizontal overflow; EN toggle;
+console clean; `node --check assets/survey.js` ok.
 
 ## 2026-10-25 — Redesign "L'atelier" (branch `claude/redesign-atelier-2026-10-25`, PR open)
 

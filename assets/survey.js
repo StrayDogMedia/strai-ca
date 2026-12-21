@@ -95,12 +95,15 @@
       observer: { href: '/examples/ormstown-observer/',
         fr: "Principe semblable : L'Ormstown Observer — des documents dispersés deviennent des explications structurées, sources conservées. →",
         en: "Same principle: The Ormstown Observer — scattered documents become structured explanations, sources kept. →" },
-      ormstowngpt: { href: '/examples/ormstowngpt/',
-        fr: "Principe semblable : OrmstownGPT — des réponses tirées d'environ 130 documents officiels, avec un lien vers chaque source. →",
-        en: "Same principle: OrmstownGPT — answers drawn from about 130 official documents, each linked to its source. →" },
-      automation: { href: '/examples/automation/',
-        fr: "Principe semblable : réception et suivi automatisés — une demande devient une tâche, un rappel et un brouillon à valider. →",
-        en: "Same principle: automated intake & follow-up — a request becomes a task, a reminder, and a draft to review. →" }
+      seneca: { href: '/examples/seneca/',
+        fr: "Principe semblable : Seneca OS — capture, tri par l'IA et tâches reliés à une seule source de vérité. →",
+        en: "Same principle: Seneca OS — capture, AI triage and tasks tied to one source of truth. →" },
+      dubest: { href: '/examples/dubest-leads/',
+        fr: "Principe semblable : Dubest — chaque demande et chaque appel d'offres devient une fiche à suivre, avant la date limite. →",
+        en: "Same principle: Dubest — every request and every tender becomes a record to follow, before the deadline. →" },
+      havelock: { href: '/examples/havelock-fair/',
+        fr: "Principe semblable : l'Exposition de Havelock — de l'inscription au registre des chèques, sans rien retaper. →",
+        en: "Same principle: the Havelock Fair — from registration to cheque register, with nothing retyped. →" }
     };
 
     const PKG = {
@@ -131,7 +134,7 @@
         why_en: "The information exists, but it's not always clear which file to look in. Gathering it and making it searchable cuts down on repeated searches.",
         tool_fr: "Une base de connaissances consultable, ou un assistant de recherche qui répond à partir de vos documents et renvoie à la source.",
         tool_en: "A searchable knowledge base, or a research assistant that answers from your documents and links back to the source.",
-        example: 'ormstowngpt', pkg: 'momentum'
+        example: 'seneca', pkg: 'momentum'
       },
       followup: {
         title_fr: "Transformer les demandes reçues en suivis visibles.",
@@ -140,7 +143,7 @@
         why_en: "When a request arrives by email or form, several manual steps can be missed on busy days. A workflow makes them systematic.",
         tool_fr: "Un flux qui capte la demande, vérifie les champs essentiels, crée la tâche, prévient la bonne personne, fixe les rappels et prépare un brouillon — avec validation avant tout envoi.",
         tool_en: "A workflow that captures the request, checks the essential fields, creates the task, notifies the right person, sets reminders, and prepares a draft — with a human check before anything is sent.",
-        example: 'automation', pkg: 'autonomie'
+        example: 'dubest', pkg: 'autonomie'
       },
       multistep: {
         title_fr: "Faire circuler un même dossier d'une étape à l'autre.",
@@ -149,7 +152,7 @@
         why_en: "When each step is prepared separately, details get lost and the same data is recopied. Reusing information from step to step cuts down on rework.",
         tool_fr: "Des outils reliés qui reprennent l'information saisie au départ — de la demande à l'analyse, à la planification et au rapport final.",
         tool_en: "Connected tools that reuse the information entered up front — from request to analysis, scheduling, and the final report.",
-        example: null, pkg: 'autonomie'
+        example: 'havelock', pkg: 'autonomie'
       },
       questions: {
         title_fr: "Créer un assistant limité à vos documents approuvés.",
@@ -158,7 +161,7 @@
         why_en: "Your team, your members, or the public often ask the same questions. An assistant limited to your approved sources answers faster, while still pointing to the source.",
         tool_fr: "Un assistant de questions-réponses restreint à vos politiques, programmes et procédures, avec un lien vers le document d'origine à chaque réponse.",
         tool_en: "A question-and-answer assistant restricted to your policies, programs, and procedures, with a link to the source document on every answer.",
-        example: 'ormstowngpt', pkg: 'momentum'
+        example: 'seneca', pkg: 'momentum'
       },
       unsure: {
         title_fr: "Repérer ensemble votre premier irritant.",
