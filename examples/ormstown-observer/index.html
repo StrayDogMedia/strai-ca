@@ -1,18 +1,18 @@
 <!DOCTYPE html>
 <html lang="fr" data-lang="fr"
-      data-title-fr="L'Ormstown Observer — Exemple · strAI.ca"
-      data-title-en="The Ormstown Observer — Example · strAI.ca">
+      data-title-fr="Ormstown Observer — Exemple · strAI.ca"
+      data-title-en="Ormstown Observer — Example · strAI.ca">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('strai-theme')||'dark')}catch(e){}</script>
-  <title>L'Ormstown Observer — Exemple · strAI.ca</title>
+  <title>Ormstown Observer — Exemple · strAI.ca</title>
   <meta name="description" id="meta-desc"
-    data-desc-fr="Comment strAI a conçu un processus de recherche et de rédaction bilingue pour un média civique : des documents publics dispersés deviennent des explications accessibles, avec vérification humaine avant publication."
-    data-desc-en="How strAI designed a bilingual research and writing process for a civic newsroom: scattered public documents become accessible explanations, with human review before publication."
-    content="Comment strAI a conçu un processus de recherche et de rédaction bilingue pour un média civique : des documents publics dispersés deviennent des explications accessibles, avec vérification humaine avant publication.">
-  <meta property="og:title" content="The Ormstown Observer — Example · strAI.ca">
-  <meta property="og:description" content="Scattered public documents become accessible bilingual explanations, with human review before publication.">
+    data-desc-fr="Deux systèmes pour un journal indépendant bilingue : un processus qui transforme les documents publics en explications bilingues vérifiées, et le Registre — 4 439 lignes de dépenses municipales reliées aux procès-verbaux officiels."
+    data-desc-en="Two systems for an independent bilingual newspaper: a process that turns public documents into checked bilingual explanations, and the Ledger — 4,439 lines of municipal spending linked to the official minutes."
+    content="Deux systèmes pour un journal indépendant bilingue : un processus qui transforme les documents publics en explications bilingues vérifiées, et le Registre — 4 439 lignes de dépenses municipales reliées aux procès-verbaux officiels.">
+  <meta property="og:title" content="Ormstown Observer — Example · strAI.ca">
+  <meta property="og:description" content="Public documents into checked bilingual explanations, and a municipal-spending ledger where every line links to the official minutes.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://strai.ca/examples/ormstown-observer/">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -70,19 +70,15 @@
 </div>
 
 <!-- ====== SUBHERO ====== -->
-<header class="subhero">
+<header class="subhero" style="view-transition-name:card-ormstown-observer">
   <div class="container narrow">
     <a href="/#examples" class="back-link" data-fr="← Tous les exemples" data-en="← All examples">← Tous les exemples</a>
     <p class="eyebrow" data-fr="Journalisme civique · en ligne" data-en="Civic journalism · live">Journalisme civique · en ligne</p>
-    <h1>Ormstown Observer</h1>
-    <p class="subhero-sub"
-      data-fr="Un petit média communautaire couvre une région bilingue à partir de documents publics souvent longs et techniques. strAI a mis en place un processus de recherche et de rédaction qui aide à rassembler les sources, à relever les faits importants et à préparer des explications accessibles — la décision de publier restant toujours humaine."
-      data-en="A small community newsroom covers a bilingual region using public documents that are often long and technical. strAI built a research and writing process that helps gather sources, identify important facts, and prepare accessible explanations—with every publishing decision remaining human.">
-      Un petit média communautaire couvre une région bilingue à partir de documents publics souvent longs et techniques. strAI a mis en place un processus de recherche et de rédaction qui aide à rassembler les sources, à relever les faits importants et à préparer des explications accessibles — la décision de publier restant toujours humaine.
-    </p>
+    <h1 style="view-transition-name:title-ormstown-observer" data-fr="Ormstown Observer" data-en="Ormstown Observer">Ormstown Observer</h1>
+    <p class="subhero-sub" data-fr="Un journal indépendant bilingue du Haut-Saint-Laurent couvre sa région à partir de documents publics longs, techniques et dispersés. strAI lui a construit deux outils : un processus de recherche et de rédaction qui prépare des explications bilingues à partir des sources, et le Registre, qui rend lisible chaque dépense approuvée par le conseil. Dans les deux cas, la décision de publier reste humaine." data-en="An independent bilingual newspaper in the Haut-Saint-Laurent covers its region from public documents that are long, technical and scattered. strAI built it two tools: a research and writing process that prepares bilingual explanations from the sources, and the Ledger, which makes every council-approved payment readable. In both, the decision to publish stays human.">Un journal indépendant bilingue du Haut-Saint-Laurent couvre sa région à partir de documents publics longs, techniques et dispersés. strAI lui a construit deux outils : un processus de recherche et de rédaction qui prépare des explications bilingues à partir des sources, et le Registre, qui rend lisible chaque dépense approuvée par le conseil. Dans les deux cas, la décision de publier reste humaine.</p>
     <div class="subhero-actions">
       <a href="/#contact" class="btn btn-primary" data-fr="Discuter d'un projet semblable" data-en="Discuss a similar project">Discuter d'un projet semblable</a>
-      <a href="https://www.ormstownobserver.ca" target="_blank" rel="noopener" class="btn btn-ghost" data-fr="Voir le média ↗" data-en="Visit the newsroom ↗">Voir le média ↗</a>
+      <a href="https://ormstownobserver.ca/finances/" target="_blank" rel="noopener" class="btn btn-ghost" data-fr="Explorer le Registre ↗" data-en="Explore the Ledger ↗">Explorer le Registre ↗</a>
     </div>
   </div>
 </header>
@@ -93,37 +89,113 @@
 
     <div class="ex-block gs-reveal">
       <h2 data-fr="Le problème" data-en="The problem">Le problème</h2>
-      <p data-fr="Les décisions qui touchent une communauté vivent dans des procès-verbaux, des règlements, des ordres du jour et des rapports — des documents publics, mais rarement lus. Ils sont longs, dispersés sur plusieurs sites et rédigés dans un langage administratif. Une petite salle de rédaction n'a pas le temps de tout éplucher chaque semaine, et l'information importante passe souvent inaperçue."
-         data-en="The decisions that affect a community live in minutes, by-laws, agendas, and reports — public documents, but rarely read. They are long, scattered across several sites, and written in administrative language. A small newsroom doesn't have time to comb through all of it every week, and the information that matters often goes unnoticed.">
-        Les décisions qui touchent une communauté vivent dans des procès-verbaux, des règlements, des ordres du jour et des rapports — des documents publics, mais rarement lus. Ils sont longs, dispersés sur plusieurs sites et rédigés dans un langage administratif. Une petite salle de rédaction n'a pas le temps de tout éplucher chaque semaine, et l'information importante passe souvent inaperçue.
+      <p data-fr="Les décisions qui touchent une communauté vivent dans des procès-verbaux, des règlements, des ordres du jour et des annexes de dépenses : des documents publics, mais rarement lus. Ils sont longs, publiés en PDF sur plusieurs sites, parfois numérisés, et rédigés dans un langage administratif. Une petite salle de rédaction n'a pas le temps de tout éplucher chaque semaine — et une liste de paiements de 30 pages est publique au sens strict, mais inutilisable en pratique." data-en="The decisions that affect a community live in minutes, by-laws, agendas and spending annexes: public documents, but rarely read. They're long, published as PDFs across several sites, sometimes scanned, and written in administrative language. A small newsroom doesn't have time to comb through all of it every week — and a 30-page payment list is public in the strict sense, but unusable in practice.">Les décisions qui touchent une communauté vivent dans des procès-verbaux, des règlements, des ordres du jour et des annexes de dépenses : des documents publics, mais rarement lus. Ils sont longs, publiés en PDF sur plusieurs sites, parfois numérisés, et rédigés dans un langage administratif. Une petite salle de rédaction n'a pas le temps de tout éplucher chaque semaine — et une liste de paiements de 30 pages est publique au sens strict, mais inutilisable en pratique.</p>
+    </div>
+
+    <div class="ex-block gs-reveal">
+      <h2 data-fr="1. Des documents publics aux explications bilingues" data-en="1. From public documents to bilingual explanations">1. Des documents publics aux explications bilingues</h2>
+      <p data-fr="Le processus part des documents officiels et se termine par une décision éditoriale humaine. L'IA fait le travail répétitif de repérage et de mise en forme; la personne qui publie garde le contrôle." data-en="The process starts from the official documents and ends with a human editorial decision. The AI does the repetitive work of finding and formatting; the person who publishes stays in control.">Le processus part des documents officiels et se termine par une décision éditoriale humaine. L'IA fait le travail répétitif de repérage et de mise en forme; la personne qui publie garde le contrôle.</p>
+      <div class="flow">
+        <div class="flow-step"><span class="fs-num">01</span><span data-fr="Les documents publics pertinents sont rassemblés et archivés au même endroit, dès leur parution." data-en="The relevant public documents are gathered and archived in one place as soon as they appear.">Les documents publics pertinents sont rassemblés et archivés au même endroit, dès leur parution.</span></div>
+        <div class="flow-step"><span class="fs-num">02</span><span data-fr="L'outil relève les points marquants et retrouve le passage source de chacun." data-en="The tool picks out the notable points and finds the source passage for each one.">L'outil relève les points marquants et retrouve le passage source de chacun.</span></div>
+        <div class="flow-step"><span class="fs-num">03</span><span data-fr="Un premier jet d'explication bilingue FR/EN est préparé, sources conservées." data-en="A first draft of a bilingual FR/EN explanation is prepared, sources kept.">Un premier jet d'explication bilingue FR/EN est préparé, sources conservées.</span></div>
+        <div class="flow-step human"><span class="fs-num">04</span><span data-fr="Un journaliste vérifie les faits, réécrit et décide de publier — étape humaine." data-en="A journalist checks the facts, rewrites and decides whether to publish — the human step.">Un journaliste vérifie les faits, réécrit et décide de publier — étape humaine.</span></div>
+      </div>
+    </div>
+
+    <div class="ex-block gs-reveal" id="registre">
+      <h2 data-fr="2. Le Registre : chaque dépense, reliée à sa source" data-en="2. The Ledger: every payment, tied to its source">2. Le Registre : chaque dépense, reliée à sa source</h2>
+      <p data-fr="Au 25 octobre 2026, le <a href='https://ormstownobserver.ca/finances/' target='_blank' rel='noopener'>Registre</a> couvre <strong>4 439 lignes de paiement</strong> approuvées par le conseil sur <strong>20 séances</strong>, de janvier 2025 à août 2026. Chaque ligne renvoie au PDF du procès-verbal officiel dont elle est tirée. Les totaux de chaque séance concordent au cent près avec la liste adoptée; le seul écart (0,12 $ en janvier 2025, deux chiffres illisibles dans un document numérisé) est documenté sur la <a href='https://ormstownobserver.ca/finances/budget/' target='_blank' rel='noopener'>page de méthode</a>."
+         data-en="As of October 25, 2026, the <a href='https://ormstownobserver.ca/finances/' target='_blank' rel='noopener'>Ledger</a> covers <strong>4,439 payment lines</strong> approved by council across <strong>20 sittings</strong>, from January 2025 to August 2026. Every line links to the official minutes PDF it was taken from. Each sitting's total reconciles to the adopted list to the penny; the one exception (a $0.12 gap in January 2025, from two digits unreadable in a scanned document) is documented on the <a href='https://ormstownobserver.ca/finances/budget/' target='_blank' rel='noopener'>method page</a>.">
+        Au 25 octobre 2026, le <a href="https://ormstownobserver.ca/finances/" target="_blank" rel="noopener">Registre</a> couvre <strong>4 439 lignes de paiement</strong> approuvées par le conseil sur <strong>20 séances</strong>, de janvier 2025 à août 2026. Chaque ligne renvoie au PDF du procès-verbal officiel dont elle est tirée. Les totaux de chaque séance concordent au cent près avec la liste adoptée; le seul écart (0,12 $ en janvier 2025, deux chiffres illisibles dans un document numérisé) est documenté sur la <a href="https://ormstownobserver.ca/finances/budget/" target="_blank" rel="noopener">page de méthode</a>.
+      </p>
+      <ul>
+        <li data-fr="<strong>Une porte d'entrée en langage courant.</strong> Une boîte de recherche et six questions formulées comme un lecteur les poserait : qui a été le plus payé cette année, qu'a approuvé la dernière séance, où va l'argent, qu'est-ce qui dépasse 25 000 $, combien coûtent les services juridiques, et ce que la loi exige."
+            data-en="<strong>A plain-language front door.</strong> A search box and six questions phrased the way a reader would ask them: who was paid the most this year, what the last sitting approved, where the money goes, what is over $25,000, what legal services cost, and what the law requires.">
+          <strong>Une porte d'entrée en langage courant.</strong> Une boîte de recherche et six questions formulées comme un lecteur les poserait : qui a été le plus payé cette année, qu'a approuvé la dernière séance, où va l'argent, qu'est-ce qui dépasse 25 000 $, combien coûtent les services juridiques, et ce que la loi exige.</li>
+        <li data-fr="<strong>Le contexte à côté des chiffres.</strong> Pour chaque catégorie, chaque séance et chaque fournisseur, une courte explication de la raison de la dépense — chaque point relié au procès-verbal ou à un article publié, jamais à la mémoire de quelqu'un."
+            data-en="<strong>Context beside the numbers.</strong> For each category, sitting and supplier, a short explanation of why the money was spent — every point tied to the minutes or to a published story, never to someone's memory.">
+          <strong>Le contexte à côté des chiffres.</strong> Pour chaque catégorie, chaque séance et chaque fournisseur, une courte explication de la raison de la dépense — chaque point relié au procès-verbal ou à un article publié, jamais à la mémoire de quelqu'un.</li>
+        <li data-fr="<strong>« Ce que la loi exige ».</strong> Un onglet qui reflète les obligations de divulgation financière du Québec, dont la <em>Loi sur les contrats des organismes municipaux</em> (C-65.01, en vigueur depuis le 1er avril 2026) : les fournisseurs payés 25 000 $ ou plus dans l'année, un registre de 15 contrats de 25 000 $ ou plus recoupés avec le SEAO et accompagnés du montant versé à ce jour, et un registre daté de 9 obligations montrant ce que la Municipalité a publié et ce qu'elle n'a pas publié — factuellement, sans qualification."
+            data-en="<strong>“What the law requires.”</strong> A tab that mirrors Québec's financial-disclosure obligations, including the <em>Loi sur les contrats des organismes municipaux</em> (C-65.01, in force since April 1, 2026): suppliers paid $25,000 or more in a year, a register of 15 contracts of $25,000 or more cross-checked against SEAO with paid-to-date, and a dated register of 9 obligations showing what the Town has and hasn't published — factually, without characterization.">
+          <strong>« Ce que la loi exige ».</strong> Un onglet qui reflète les obligations de divulgation financière du Québec, dont la <em>Loi sur les contrats des organismes municipaux</em> (C-65.01, en vigueur depuis le 1er avril 2026) : les fournisseurs payés 25 000 $ ou plus dans l'année, un registre de 15 contrats de 25 000 $ ou plus recoupés avec le SEAO et accompagnés du montant versé à ce jour, et un registre daté de 9 obligations montrant ce que la Municipalité a publié et ce qu'elle n'a pas publié — factuellement, sans qualification.</li>
+      </ul>
+      <p class="ex-note" style="margin-top:1.4rem;"
+         data-fr="Voir l'onglet <a href='https://ormstownobserver.ca/finances/?tab=disclosures' target='_blank' rel='noopener'>Ce que la loi exige ↗</a> et la <a href='https://ormstownobserver.ca/finances/budget/' target='_blank' rel='noopener'>méthode et les sources ↗</a> sur le site du journal."
+         data-en="See the <a href='https://ormstownobserver.ca/finances/?tab=disclosures' target='_blank' rel='noopener'>What the law requires ↗</a> tab and the <a href='https://ormstownobserver.ca/finances/budget/' target='_blank' rel='noopener'>method and sources ↗</a> on the newspaper's site.">
+        Voir l'onglet <a href="https://ormstownobserver.ca/finances/?tab=disclosures" target="_blank" rel="noopener">Ce que la loi exige ↗</a> et la <a href="https://ormstownobserver.ca/finances/budget/" target="_blank" rel="noopener">méthode et les sources ↗</a> sur le site du journal.
       </p>
     </div>
 
     <div class="ex-block gs-reveal">
-      <h2 data-fr="Comment ça fonctionne" data-en="How it works">Comment ça fonctionne</h2>
-      <p data-fr="Le processus part des documents officiels et se termine par une décision éditoriale humaine. L'IA fait le travail répétitif de repérage et de mise en forme; la personne qui publie garde le contrôle."
-         data-en="The process starts from the official documents and ends with a human editorial decision. The AI does the repetitive work of locating and shaping; the person who publishes stays in control.">
-        Le processus part des documents officiels et se termine par une décision éditoriale humaine. L'IA fait le travail répétitif de repérage et de mise en forme; la personne qui publie garde le contrôle.
+      <h2 data-fr="Comment le Registre est tenu à jour" data-en="How the Ledger is kept current">Comment le Registre est tenu à jour</h2>
+      <p data-fr="Le processus part du document officiel et se termine par une vérification humaine. Rien n'est publié tant que les chiffres ne concordent pas."
+         data-en="The process starts from the official document and ends with a human check. Nothing is published until the figures reconcile.">
+        Le processus part du document officiel et se termine par une vérification humaine. Rien n'est publié tant que les chiffres ne concordent pas.
       </p>
       <div class="flow">
-        <div class="flow-step"><span class="fs-num">01</span><span data-fr="Les documents publics pertinents sont rassemblés au même endroit." data-en="The relevant public documents are gathered in one place.">Les documents publics pertinents sont rassemblés au même endroit.</span></div>
-        <div class="flow-step"><span class="fs-num">02</span><span data-fr="L'outil relève les points marquants et retrouve le passage source de chacun." data-en="The tool surfaces the notable points and locates the source passage for each.">L'outil relève les points marquants et retrouve le passage source de chacun.</span></div>
-        <div class="flow-step"><span class="fs-num">03</span><span data-fr="Un premier jet d'explication bilingue FR/EN est préparé, sources conservées." data-en="A first draft of a bilingual FR/EN explanation is prepared, with sources kept.">Un premier jet d'explication bilingue FR/EN est préparé, sources conservées.</span></div>
-        <div class="flow-step human"><span class="fs-num">04</span><span data-fr="Un journaliste vérifie les faits, réécrit et décide de publier — étape humaine." data-en="A journalist checks the facts, rewrites, and decides whether to publish — human step.">Un journaliste vérifie les faits, réécrit et décide de publier — étape humaine.</span></div>
+        <div class="flow-step"><span class="fs-num">01</span><span data-fr="Le procès-verbal d'une séance paraît sur le site municipal; son annexe des dépenses est transcrite ligne par ligne." data-en="A sitting's minutes appear on the municipal site; its expense annex is transcribed line by line.">Le procès-verbal d'une séance paraît sur le site municipal; son annexe des dépenses est transcrite ligne par ligne.</span></div>
+        <div class="flow-step"><span class="fs-num">02</span><span data-fr="Chaque ligne reçoit une catégorie et un fournisseur normalisé; la somme est comparée au total adopté, au cent près." data-en="Each line gets a category and a normalized supplier; the sum is compared with the adopted total, to the penny.">Chaque ligne reçoit une catégorie et un fournisseur normalisé; la somme est comparée au total adopté, au cent près.</span></div>
+        <div class="flow-step"><span class="fs-num">03</span><span data-fr="Un validateur de 14 vérifications tourne avant chaque mise en ligne : sources, liens, parité des deux langues, totaux, registres." data-en="A validator with 14 checks runs before every release: sources, links, parity of both languages, totals, registers.">Un validateur de 14 vérifications tourne avant chaque mise en ligne : sources, liens, parité des deux langues, totaux, registres.</span></div>
+        <div class="flow-step human"><span class="fs-num">04</span><span data-fr="La salle de rédaction écrit le contexte de la séance et relit — étape humaine, et la seule qui décide de publier." data-en="The newsroom writes the sitting's context and reviews — the human step, and the only one that decides to publish.">La salle de rédaction écrit le contexte de la séance et relit — étape humaine, et la seule qui décide de publier.</span></div>
       </div>
     </div>
 
     <div class="ex-block gs-reveal">
-      <h2 data-fr="Ce qui reste humain" data-en="What stays human">Ce qui reste humain</h2>
+      <h2 data-fr="Les choix techniques qui comptent" data-en="The engineering choices that matter">Les choix techniques qui comptent</h2>
+      <p data-fr="Un outil de reddition de comptes doit être plus difficile à casser, à falsifier ou à abandonner que l'information qu'il publie. Les choix ci-dessous sont ennuyeux à dessein."
+         data-en="An accountability tool has to be harder to break, to tamper with, or to abandon than the information it publishes. The choices below are deliberately boring.">
+        Un outil de reddition de comptes doit être plus difficile à casser, à falsifier ou à abandonner que l'information qu'il publie. Les choix ci-dessous sont ennuyeux à dessein.
+      </p>
       <ul>
-        <li data-fr="Le jugement éditorial : quoi couvrir, quel angle, quoi laisser de côté." data-en="Editorial judgment: what to cover, which angle, what to leave out.">Le jugement éditorial : quoi couvrir, quel angle, quoi laisser de côté.</li>
-        <li data-fr="La vérification des faits par rapport aux documents source." data-en="Fact-checking against the source documents.">La vérification des faits par rapport aux documents source.</li>
-        <li data-fr="La décision finale de publier, et la responsabilité de ce qui est publié." data-en="The final decision to publish, and responsibility for what is published.">La décision finale de publier, et la responsabilité de ce qui est publié.</li>
+        <li data-fr="<strong>Un site statique, sans base de données.</strong> Hébergé sur GitHub Pages; les données vivent dans des fichiers texte versionnés. Chaque changement est un commit qu'on peut relire et annuler. Coût d'hébergement : zéro."
+            data-en="<strong>A static site, no database.</strong> Hosted on GitHub Pages; the data lives in versioned text files. Every change is a commit that can be reviewed and reverted. Hosting cost: zero.">
+          <strong>Un site statique, sans base de données.</strong> Hébergé sur GitHub Pages; les données vivent dans des fichiers texte versionnés. Chaque changement est un commit qu'on peut relire et annuler. Coût d'hébergement : zéro.</li>
+        <li data-fr="<strong>Rendu par <code>textContent</code> uniquement.</strong> Aucune donnée n'est injectée comme HTML, donc rien dans un fichier de données ne peut devenir un script dans le navigateur du lecteur."
+            data-en="<strong>textContent-only rendering.</strong> No data is ever injected as HTML, so nothing in a data file can become a script in the reader's browser.">
+          <strong>Rendu par <code>textContent</code> uniquement.</strong> Aucune donnée n'est injectée comme HTML, donc rien dans un fichier de données ne peut devenir un script dans le navigateur du lecteur.</li>
+        <li data-fr="<strong>Liste blanche de liens.</strong> Les liens sortants ne peuvent pointer que vers le site municipal, le SEAO et LégisQuébec. Tout autre domaine est affiché comme texte, jamais comme lien."
+            data-en="<strong>Link allowlist.</strong> Outbound links can only point to the municipal site, SEAO and LégisQuébec. Any other domain is shown as text, never as a link.">
+          <strong>Liste blanche de liens.</strong> Les liens sortants ne peuvent pointer que vers le site municipal, le SEAO et LégisQuébec. Tout autre domaine est affiché comme texte, jamais comme lien.</li>
+        <li data-fr="<strong>Des fichiers de données rédigés à la main, et un validateur qui les surveille.</strong> Le contexte et les registres sont écrits par la rédaction, pas générés. Quatorze vérifications automatiques font échouer la publication si une source manque, si un lien est brisé, si une séance n'a pas de contexte ou si un total ne concorde pas."
+            data-en="<strong>Hand-authored data files, with a validator watching them.</strong> The context and the registers are written by the newsroom, not generated. Fourteen automated checks fail the build if a source is missing, a link is broken, a sitting has no context, or a total doesn't reconcile.">
+          <strong>Des fichiers de données rédigés à la main, et un validateur qui les surveille.</strong> Le contexte et les registres sont écrits par la rédaction, pas générés. Quatorze vérifications automatiques font échouer la publication si une source manque, si un lien est brisé, si une séance n'a pas de contexte ou si un total ne concorde pas.</li>
+        <li data-fr="<strong>Bilingue par construction.</strong> Chaque chaîne existe en français et en anglais, et le validateur refuse une entrée qui n'a qu'une langue. Le français n'est jamais « à venir »."
+            data-en="<strong>Bilingual by construction.</strong> Every string exists in French and English, and the validator refuses an entry that has only one language. French is never “coming soon”.">
+          <strong>Bilingue par construction.</strong> Chaque chaîne existe en français et en anglais, et le validateur refuse une entrée qui n'a qu'une langue. Le français n'est jamais « à venir ».</li>
+      </ul>
+    </div>
+
+    <div class="ex-block gs-reveal">
+      <h2 data-fr="En chiffres" data-en="By the numbers">En chiffres</h2>
+      <div class="ex-stats">
+        <div class="ex-stat"><span class="ex-stat-v" data-fr="4 439" data-en="4,439">4 439</span><span class="ex-stat-l" data-fr="lignes de paiement, chacune reliée à son procès-verbal" data-en="payment lines, each linked to its minutes">lignes de paiement, chacune reliée à son procès-verbal</span></div>
+        <div class="ex-stat"><span class="ex-stat-v" data-fr="20" data-en="20">20</span><span class="ex-stat-l" data-fr="séances du conseil, de janvier 2025 à août 2026" data-en="council sittings, January 2025 to August 2026">séances du conseil, de janvier 2025 à août 2026</span></div>
+        <div class="ex-stat"><span class="ex-stat-v" data-fr="0,12 $" data-en="$0.12">0,12 $</span><span class="ex-stat-l" data-fr="seul écart sur 20 mois — documenté, pas caché" data-en="the only gap in 20 months — documented, not hidden">seul écart sur 20 mois — documenté, pas caché</span></div>
+      </div>
+      <p class="ex-note" data-fr="Chiffres relevés sur le site du journal le 25 octobre 2026." data-en="Figures read from the newspaper's site on October 25, 2026.">Chiffres relevés sur le site du journal le 25 octobre 2026.</p>
+    </div>
+
+    <div class="ex-block gs-reveal">
+      <h2 data-fr="Ce que ce modèle offre à votre organisation" data-en="What this pattern gives your organization">Ce que ce modèle offre à votre organisation</h2>
+      <p data-fr="Le même modèle — des documents officiels transcrits, reliés à leur source, expliqués et vérifiés avant publication — s'applique à bien d'autres choses qu'un journal : le registre des dépenses d'une petite municipalité, le suivi des subventions d'un organisme communautaire, les décisions d'un conseil d'administration, l'inventaire des règlements d'une MRC."
+         data-en="The same pattern — official documents transcribed, linked to their source, explained, and checked before publication — applies to much more than a newspaper: a small municipality's own spending register, a community organization's grant tracking, a board's decisions, a regional county's inventory of by-laws.">
+        Le même modèle — des documents officiels transcrits, reliés à leur source, expliqués et vérifiés avant publication — s'applique à bien d'autres choses qu'un journal : le registre des dépenses d'une petite municipalité, le suivi des subventions d'un organisme communautaire, les décisions d'un conseil d'administration, l'inventaire des règlements d'une MRC.
+      </p>
+      <ul>
+        <li data-fr="<strong>Peu coûteux à héberger.</strong> Pas de serveur, pas de base de données, pas d'abonnement mensuel. Un dépôt Git et un hébergement de pages statiques suffisent." data-en="<strong>Cheap to host.</strong> No server, no database, no monthly subscription. A Git repository and static-page hosting are enough.">
+          <strong>Peu coûteux à héberger.</strong> Pas de serveur, pas de base de données, pas d'abonnement mensuel. Un dépôt Git et un hébergement de pages statiques suffisent.</li>
+        <li data-fr="<strong>Vérifiable.</strong> Chaque chiffre renvoie au document d'où il vient. Un lecteur, un vérificateur ou un conseiller peut remonter à la source en un clic." data-en="<strong>Verifiable.</strong> Every figure points to the document it came from. A reader, an auditor or a council member can trace it to the source in one click.">
+          <strong>Vérifiable.</strong> Chaque chiffre renvoie au document d'où il vient. Un lecteur, un vérificateur ou un conseiller peut remonter à la source en un clic.</li>
+        <li data-fr="<strong>Maintenable par une petite équipe.</strong> Ajouter une séance, c'est ajouter un fichier et lancer le validateur. Pas besoin d'un développeur pour l'entretien courant — et quand quelqu'un se trompe, la publication échoue au lieu de publier une erreur." data-en="<strong>Maintainable by a small team.</strong> Adding a sitting means adding a file and running the validator. No developer is needed for routine upkeep — and when someone slips, the build fails instead of publishing a mistake.">
+          <strong>Maintenable par une petite équipe.</strong> Ajouter une séance, c'est ajouter un fichier et lancer le validateur. Pas besoin d'un développeur pour l'entretien courant — et quand quelqu'un se trompe, la publication échoue au lieu de publier une erreur.</li>
+        <li data-fr="<strong>Conforme par défaut.</strong> La structure bilingue et les références aux lois sont intégrées dès le départ, pas ajoutées après coup." data-en="<strong>Compliant by default.</strong> The bilingual structure and the references to the law are built in from the start, not bolted on afterwards.">
+          <strong>Conforme par défaut.</strong> La structure bilingue et les références aux lois sont intégrées dès le départ, pas ajoutées après coup.</li>
       </ul>
       <p class="ex-note" style="margin-top:1.4rem;"
-         data-fr="L'objectif n'est pas de remplacer le journalisme, mais de retirer les heures de lecture et de mise en forme qui empêchent une petite équipe de couvrir davantage."
-         data-en="The goal isn't to replace journalism, but to remove the hours of reading and formatting that keep a small team from covering more.">
-        L'objectif n'est pas de remplacer le journalisme, mais de retirer les heures de lecture et de mise en forme qui empêchent une petite équipe de couvrir davantage.
+         data-fr="Le Registre est publié par un journal indépendant, qui en garde la responsabilité éditoriale. strAI en a conçu et construit l'outil; le journal décide de ce qui y paraît."
+         data-en="The Ledger is published by an independent newspaper, which keeps editorial responsibility for it. strAI designed and built the tool; the newspaper decides what appears in it.">
+        Le Registre est publié par un journal indépendant, qui en garde la responsabilité éditoriale. strAI en a conçu et construit l'outil; le journal décide de ce qui y paraît.
       </p>
     </div>
 
@@ -133,11 +205,8 @@
 <!-- ====== CTA ====== -->
 <section class="example-cta">
   <div class="container narrow">
-    <h2 data-fr="Un flot de documents à rendre lisible?" data-en="A stream of documents to make readable?">Un flot de documents à rendre lisible?</h2>
-    <p data-fr="Si votre organisation produit ou reçoit beaucoup de documents que peu de gens ont le temps de lire, un processus semblable peut être conçu autour de votre contenu."
-       data-en="If your organization produces or receives many documents that few people have time to read, a similar process can be built around your content.">
-      Si votre organisation produit ou reçoit beaucoup de documents que peu de gens ont le temps de lire, un processus semblable peut être conçu autour de votre contenu.
-    </p>
+    <h2 data-fr="Des documents publics que personne ne peut lire?" data-en="Public documents nobody can read?">Des documents publics que personne ne peut lire?</h2>
+    <p data-fr="Si votre organisation publie des décisions, des dépenses ou des contrats dans des PDF que peu de gens ouvrent, un processus semblable peut être construit autour de vos documents — et entretenu par votre équipe." data-en="If your organization publishes decisions, spending or contracts in PDFs that few people open, a similar process can be built around your documents — and maintained by your own team.">Si votre organisation publie des décisions, des dépenses ou des contrats dans des PDF que peu de gens ouvrent, un processus semblable peut être construit autour de vos documents — et entretenu par votre équipe.</p>
     <a href="/#contact" class="btn btn-primary" data-fr="Réserver un appel de 30 minutes" data-en="Book a 30-minute call">Réserver un appel de 30 minutes</a>
     <a href="/#examples" class="btn btn-ghost" data-fr="Voir les autres exemples" data-en="See the other examples">Voir les autres exemples</a>
   </div>

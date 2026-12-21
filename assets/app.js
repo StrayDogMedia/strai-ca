@@ -237,3 +237,75 @@ if (dogEl && logoEl) {
 
 // Apply stored/default language once the DOM is ready (script is deferred)
 applyLang(lang);
+
+// ============================================================
+// Navigation and reading effects (2026-12). All optional: without JS,
+// or with reduced motion, every element stays visible and static.
+// ============================================================
+(() => {
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce) return;
+  document.documentElement.classList.add('fx');
+
+  // Flow diagrams build step by step when they come on screen.
+  const flows = document.querySelectorAll('.flow');
+  flows.forEach(f => f.querySelectorAll('.flow-step').forEach((s, i) => s.style.setProperty('--i', i)));
+  // Reveal any diagram that has reached the lower 85% of the screen, or been
+  // scrolled past (fast scrolls and anchor jumps), so nothing stays hidden.
+  const checkFlows = () => flows.forEach(f => {
+    if (!f.classList.contains('in') && f.getBoundingClientRect().top < innerHeight * 0.85) f.classList.add('in');
+  });
+  if (flows.length) {
+    addEventListener('scroll', checkFlows, { passive: true });
+    addEventListener('resize', checkFlows);
+    checkFlows();
+  }
+
+  // Whole-number figures count up the first time they are seen.
+  const countEls = [...document.querySelectorAll('.ex-stat-v, .example-num b')]
+    .filter(el => /^\d[\d\s\u00a0\u202f,]*$/.test(el.textContent.trim()));
+  const countUp = el => {
+    const final = el.textContent;
+    const target = parseInt(final.replace(/\D/g, ''), 10);
+    if (!target || target < 4) return;
+    const sep = (final.match(/[\s\u00a0\u202f,]/) || [''])[0];
+    const fmt = n => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, sep);
+    const t0 = performance.now(), dur = 1100;
+    const step = now => {
+      const p = Math.min(1, (now - t0) / dur);
+      const eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = p < 1 ? fmt(Math.round(target * eased)) : final;
+      if (p < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  };
+  if ('IntersectionObserver' in window && countEls.length) {
+    const co = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) { countUp(e.target); co.unobserve(e.target); }
+    }), { threshold: 0.6 });
+    countEls.forEach(el => co.observe(el));
+  }
+
+  // Pointer spotlight on example cards.
+  document.querySelectorAll('.example-card').forEach(c => {
+    c.addEventListener('pointermove', e => {
+      const r = c.getBoundingClientRect();
+      c.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+      c.style.setProperty('--my', (e.clientY - r.top) + 'px');
+    });
+  });
+
+  // Reading progress bar on example pages.
+  if (document.querySelector('.example-body')) {
+    const bar = document.createElement('div');
+    bar.className = 'read-progress';
+    bar.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(bar);
+    const upd = () => {
+      const h = document.documentElement.scrollHeight - innerHeight;
+      bar.style.transform = `scaleX(${h > 0 ? Math.min(1, scrollY / h) : 0})`;
+    };
+    addEventListener('scroll', upd, { passive: true });
+    upd();
+  }
+})();
