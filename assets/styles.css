@@ -1549,3 +1549,83 @@ html:active-view-transition::after {
 ::view-transition-new(site-nav) { animation: vt-nav-in 0.3s ease 0.1s both; }
 @keyframes vt-nav-out { to { opacity: 0; } }
 @keyframes vt-nav-in { from { opacity: 0; } }
+
+/* ============================================================
+   Audience switch (OBNL / PME) and funding directory (2026-12)
+============================================================ */
+.aud-switch { display: flex; align-items: center; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.6rem; }
+.aud-label { font-family: var(--font-m); font-size: 0.78rem; letter-spacing: 0.04em; color: var(--muted-lt); margin-right: 0.2rem; }
+.aud-btn, .fdb-pill {
+  font: inherit; font-size: 0.86rem; cursor: pointer;
+  padding: 0.45rem 0.95rem; border-radius: 999px;
+  border: 1px solid var(--border); background: transparent; color: var(--body-text);
+  transition: background 0.25s, color 0.25s, border-color 0.25s, transform 0.2s;
+}
+.aud-btn:hover, .fdb-pill:hover { border-color: var(--accent); transform: translateY(-1px); }
+.aud-btn[aria-pressed="true"], .fdb-pill[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--bg-deep); }
+.aud-btn:focus-visible, .fdb-pill:focus-visible, .fdb-sel:focus-visible, .fdb-q:focus-visible, .fdb-apply:focus-visible, .fdb-link:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 2px; }
+
+/* Examples tagged for the chosen audience */
+.example-card.for-you .example-tag::after {
+  content: '★'; margin-left: 0.5rem; color: var(--accent);
+}
+.example-card { transition: order 0s; }
+
+/* Funding directory */
+#financement { padding: 6rem 0; border-top: 1px solid var(--border); }
+.fdb-intro { max-width: 720px; color: var(--muted-lt); line-height: 1.75; margin: 0.8rem 0 2rem; }
+.fdb-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 0.8rem; margin-bottom: 0.8rem; }
+.fdb-pills { display: flex; gap: 0.4rem; }
+.fdb-sel, .fdb-q {
+  font: inherit; font-size: 0.86rem; min-height: 40px; padding: 0.45rem 0.7rem;
+  background: var(--surface); color: var(--body-text);
+  border: 1px solid var(--border); border-radius: var(--radius);
+}
+.fdb-q { flex: 1 1 200px; min-width: 0; }
+.fdb-check { display: flex; align-items: center; gap: 0.4rem; font-size: 0.86rem; color: var(--muted-lt); cursor: pointer; }
+.fdb-check input { accent-color: var(--accent); width: 16px; height: 16px; }
+.fdb-count { font-family: var(--font-m); font-size: 0.76rem; color: var(--muted); margin: 0.4rem 0 1rem; }
+.fdb-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 1rem; }
+.fdb-card {
+  display: flex; flex-direction: column; gap: 0.55rem;
+  background: var(--card-bg); border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 1.2rem 1.2rem 1rem; position: relative;
+  transition: border-color 0.3s, transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.3s;
+}
+.fdb-card:hover { border-color: rgba(242,169,59,0.4); transform: translateY(-2px); box-shadow: 0 10px 24px rgba(0,0,0,0.18); }
+.fx .fdb-card { animation: fdb-in 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) both; animation-delay: calc(var(--i, 0) * 45ms); }
+@keyframes fdb-in { from { opacity: 0; transform: translateY(10px); } }
+.fdb-meta { display: flex; flex-wrap: wrap; gap: 0.4rem 0.8rem; font-family: var(--font-m); font-size: 0.7rem; letter-spacing: 0.04em; }
+.fdb-level { color: var(--accent); }
+.fdb-status { color: var(--muted-lt); }
+.fdb-status::before { content: ''; display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin-right: 0.4rem; vertical-align: 1px; background: var(--muted); }
+.st-open .fdb-status::before { background: #5BBF73; box-shadow: 0 0 8px rgba(91,191,115,0.5); }
+.st-deadline .fdb-status::before { background: var(--accent-2); }
+.st-closed .fdb-status::before { background: #C4544A; }
+.fdb-card h3 { font-size: 1rem; line-height: 1.35; margin: 0.35rem 0 0.15rem; }
+.fdb-funder { font-size: 0.8rem; color: var(--muted); margin: 0; }
+.fdb-amount { font-size: 0.88rem; font-weight: 600; color: var(--accent-2); margin: 0; line-height: 1.5; }
+.fdb-sum { font-size: 0.86rem; line-height: 1.6; color: var(--body-text); margin: 0; }
+.fdb-note { font-size: 0.8rem; line-height: 1.5; color: var(--muted-lt); font-style: italic; margin: 0; }
+.fdb-tags { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.2rem; }
+.fdb-tag { font-size: 0.7rem; padding: 0.15rem 0.55rem; border-radius: 999px; border: 1px solid var(--border); color: var(--muted-lt); }
+.fdb-tag.t-grant { border-color: rgba(91,191,115,0.45); }
+.fdb-tag.t-loan { border-color: rgba(196,84,74,0.45); }
+.fdb-card footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.6rem; margin-top: auto; padding-top: 0.7rem; border-top: 1px solid var(--border); }
+.fdb-link { font-family: var(--font-m); font-size: 0.74rem; color: var(--muted-lt); }
+.fdb-link:hover { color: var(--accent-2); }
+.fdb-apply {
+  font-size: 0.8rem; font-weight: 600; color: var(--bg-deep); background: var(--accent);
+  padding: 0.4rem 0.8rem; border-radius: var(--radius-sm);
+  transition: background 0.2s, transform 0.2s;
+}
+.fdb-apply:hover { background: var(--accent-2); transform: translateX(2px); }
+.fdb-empty { color: var(--muted-lt); }
+.fdb-disclaimer { font-size: 0.8rem; line-height: 1.6; color: var(--muted); margin-top: 1.6rem; max-width: 900px; }
+.fdb-disclaimer a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) {
+  .fx .fdb-card { animation: none; }
+  .fdb-card:hover, .aud-btn:hover, .fdb-pill:hover, .fdb-apply:hover { transform: none; }
+}
+/* Card footers must not inherit the site footer's styles */
+.fdb-card footer { background: none; border-left: 0; border-right: 0; border-bottom: 0; padding: 0.7rem 0 0; margin-bottom: 0; text-align: left; }

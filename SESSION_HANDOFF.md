@@ -1,6 +1,25 @@
 # SESSION_HANDOFF — strAI.ca
 
-**Last session:** 2026-12-21
+**Last session:** 2026-12-21 (afternoon)
+
+## 2026-12-21 (afternoon) — Two audiences (OBNL / PME) + live funding directory
+
+- **Audience switch** in the hero ("Je représente : un OBNL / une PME"), remembered in
+  localStorage `strai-aud`, also settable by link `?pour=obnl` / `?pour=pme`. Elements with
+  `data-fr-obnl` / `data-fr-pme` (and `-en`) swap text: hero eyebrow and headline, package and
+  monthly prices (PME sees regular price with the 20% non-profit price as a note), the funding
+  section title. Example cards carry `data-aud`; matching cards move first and get a ★.
+- **Funding directory** (`#financement` on the homepage and `#repertoire` on
+  `/examples/financement/`): `assets/funding-data.js` (31 public programs: MRC du
+  Haut-Saint-Laurent, Montérégie, Québec; FR/EN text written for the public, no internal fit
+  notes, artist-only grants left out) rendered by `assets/funding.js` with filters
+  (audience, level, type, open only, search). Snapshot dated 2026-12-21 from the Notion
+  "SDM Funding Leads" database; **not auto-synced yet**.
+- **Start my application with strAI**: programs flagged `supplier:true` (outside supplier or
+  trainer fees eligible) link to `/?programme=<id>#contact`; the form pre-selects "Demande de
+  financement préparée par strAI", pre-fills the message (program, strAI as supplier where the
+  program allows, client reviews/signs/submits) and adds a hidden `programme` field.
+- Card footers reset so they don't inherit the site `footer` styles.
 
 ## 2026-12-21 — Examples reworked: Seneca featured, four examples, OrmstownGPT retired
 
