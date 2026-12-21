@@ -86,9 +86,9 @@
   <div class="container">
     <div class="hero-wrap">
       <div class="hero-content">
-        <p class="eyebrow gs-reveal" data-fr="Atelier d'automatisation et d'IA · OBNL du Québec" data-en="Automation and AI workshop · Quebec nonprofits">Atelier d'automatisation et d'IA · OBNL du Québec</p>
+        <p class="eyebrow gs-reveal" data-fr="Atelier d'automatisation et d'IA · OBNL et PME du Québec" data-en="Automation and AI workshop · Quebec non-profits and small businesses" data-fr-obnl="Atelier d'automatisation et d'IA · OBNL du Québec" data-en-obnl="Automation and AI workshop · Quebec non-profits" data-fr-pme="Atelier d'automatisation et d'IA · PME du Québec" data-en-pme="Automation and AI workshop · Quebec small businesses">Atelier d'automatisation et d'IA · OBNL et PME du Québec</p>
         <h1 class="hero-h1 gs-reveal">
-          <span data-fr="Moins d'administration. <span class='glow'>Plus de mission.</span>" data-en="Less administration. <span class='glow'>More time for your mission.</span>">Moins d'administration. <span class="glow">Plus de mission.</span></span>
+          <span data-fr="Moins d'administration. <span class='glow'>Plus de mission.</span>" data-en="Less administration. <span class='glow'>More time for your mission.</span>" data-fr-pme="Moins d'administration. <span class='glow'>Plus de temps pour vos clients.</span>" data-en-pme="Less administration. <span class='glow'>More time for your customers.</span>">Moins d'administration. <span class="glow">Plus de mission.</span></span>
         </h1>
         <p class="hero-tagline gs-reveal"
           data-fr="L'IA qui enlève du travail, pas du contrôle."
@@ -103,6 +103,11 @@
         <div class="hero-ctas gs-reveal">
           <a href="#assessment" class="btn btn-primary" data-fr="Trouver mon meilleur point de départ" data-en="Find my best starting point">Trouver mon meilleur point de départ</a>
           <a href="#examples" class="btn btn-ghost" data-fr="Voir des exemples concrets ↓" data-en="See practical examples ↓">Voir des exemples concrets ↓</a>
+        </div>
+        <div class="aud-switch gs-reveal" role="group" aria-label="Je représente">
+          <span class="aud-label" data-fr="Je représente :" data-en="I represent:">Je représente :</span>
+          <button type="button" class="aud-btn" data-aud-set="obnl" aria-pressed="false" data-fr="un OBNL" data-en="a non-profit">un OBNL</button>
+          <button type="button" class="aud-btn" data-aud-set="pme" aria-pressed="false" data-fr="une PME" data-en="a small business">une PME</button>
         </div>
       </div>
 
@@ -220,7 +225,7 @@
       <p class="lead" data-fr="Un bon outil d'IA ne commence pas par une technologie. Il commence par une tâche qui prend trop de temps, une information difficile à retrouver ou un suivi qui dépend encore de la mémoire d'une personne. Voici quelques systèmes que nous avons conçus pour ce genre de problème." data-en="A useful AI tool doesn't begin with technology. It begins with a task that takes too long, information that's hard to find, or follow-up that still depends on someone's memory. Here are a few systems we've designed for problems like these.">Un bon outil d'IA ne commence pas par une technologie. Il commence par une tâche qui prend trop de temps, une information difficile à retrouver ou un suivi qui dépend encore de la mémoire d'une personne. Voici quelques systèmes que nous avons conçus pour ce genre de problème.</p>
     </div>
     <div class="examples-grid">
-      <a class="example-card featured gs-reveal" href="/examples/seneca/" style="view-transition-name:card-seneca">
+      <a class="example-card featured gs-reveal" href="/examples/seneca/" data-aud="obnl pme" style="view-transition-name:card-seneca">
         <div>
           <div class="example-tag" data-fr="Notre propre système · en usage quotidien" data-en="Our own system · in daily use">Notre propre système · en usage quotidien</div>
           <h3 style="view-transition-name:title-seneca" data-fr="Seneca OS" data-en="Seneca OS">Seneca OS</h3>
@@ -231,35 +236,35 @@
           <span class="example-link" data-fr="Voir comment il fonctionne →" data-en="See how it works →">Voir comment il fonctionne →</span>
         </div>
       </a>
-      <a class="example-card gs-reveal" href="/examples/havelock-fair/" style="view-transition-name:card-havelock-fair">
+      <a class="example-card gs-reveal" href="/examples/havelock-fair/" data-aud="obnl" style="view-transition-name:card-havelock-fair">
         <div class="example-tag" data-fr="Exposition agricole · client" data-en="Agricultural fair · client">Exposition agricole · client</div>
         <h3 style="view-transition-name:title-havelock-fair" data-fr="Exposition de Havelock" data-en="Havelock Fair">Exposition de Havelock</h3>
         <p data-fr="De l'inscription au registre des chèques : une seule chaîne pour 27 classes de concours, où le juge n'écrit que deux choses et où l'argent est rapproché au cent près avant chaque chèque." data-en="From registration to cheque register: one chain for 27 competition classes, where the judge writes only two things and the money is reconciled to the penny before every cheque.">De l'inscription au registre des chèques : une seule chaîne pour 27 classes de concours, où le juge n'écrit que deux choses et où l'argent est rapproché au cent près avant chaque chèque.</p>
         <p class="example-num" data-fr="<b>659</b> sections, une grille de prix chacune" data-en="<b>659</b> sections, each with its own prize grid"><b>659</b> sections, une grille de prix chacune</p>
         <span class="example-link" data-fr="Voir l'exemple →" data-en="See the example →">Voir l'exemple →</span>
       </a>
-      <a class="example-card gs-reveal" href="/examples/le-boise/" style="view-transition-name:card-le-boise">
+      <a class="example-card gs-reveal" href="/examples/le-boise/" data-aud="pme" style="view-transition-name:card-le-boise">
         <div class="example-tag" data-fr="Producteur agricole · client" data-en="Farm producer · client">Producteur agricole · client</div>
         <h3 style="view-transition-name:title-le-boise" data-fr="Le Boisé St-Jean-Baptiste" data-en="Le Boisé St-Jean-Baptiste">Le Boisé St-Jean-Baptiste</h3>
         <p data-fr="Ventes Square, Google, Merchant Center et Analytics dans un seul rapport privé et bilingue, alimenté chaque jour par n8n." data-en="Square sales, Google, Merchant Center and Analytics in one private bilingual report, fed daily by n8n.">Ventes Square, Google, Merchant Center et Analytics dans un seul rapport privé et bilingue, alimenté chaque jour par n8n.</p>
         <p class="example-num" data-fr="<b>5</b> sources réunies dans un rapport privé, mis à jour chaque jour" data-en="<b>5</b> sources in one private report, refreshed daily"><b>5</b> sources réunies dans un rapport privé, mis à jour chaque jour</p>
         <span class="example-link" data-fr="Voir l'exemple →" data-en="See the example →">Voir l'exemple →</span>
       </a>
-      <a class="example-card gs-reveal" href="/examples/ormstown-observer/" style="view-transition-name:card-ormstown-observer">
+      <a class="example-card gs-reveal" href="/examples/ormstown-observer/" data-aud="obnl" style="view-transition-name:card-ormstown-observer">
         <div class="example-tag" data-fr="Journalisme civique · en ligne" data-en="Civic journalism · live">Journalisme civique · en ligne</div>
         <h3 style="view-transition-name:title-ormstown-observer" data-fr="Ormstown Observer" data-en="Ormstown Observer">Ormstown Observer</h3>
         <p data-fr="Pour un journal indépendant bilingue : des documents publics aux explications FR/EN vérifiées, et le Registre, où chaque dépense municipale est reliée au procès-verbal officiel." data-en="For an independent bilingual newspaper: public documents into checked FR/EN explanations, and the Ledger, where every municipal payment links to the official minutes.">Pour un journal indépendant bilingue : des documents publics aux explications FR/EN vérifiées, et le Registre, où chaque dépense municipale est reliée au procès-verbal officiel.</p>
         <p class="example-num" data-fr="<b>4 439</b> lignes de paiement reliées à leur source" data-en="<b>4,439</b> payment lines linked to their source"><b>4 439</b> lignes de paiement reliées à leur source</p>
         <span class="example-link" data-fr="Voir l'exemple →" data-en="See the example →">Voir l'exemple →</span>
       </a>
-      <a class="example-card gs-reveal" href="/examples/dubest-leads/" style="view-transition-name:card-dubest-leads">
+      <a class="example-card gs-reveal" href="/examples/dubest-leads/" data-aud="pme" style="view-transition-name:card-dubest-leads">
         <div class="example-tag" data-fr="Entrepreneur général · en ligne" data-en="General contractor · live">Entrepreneur général · en ligne</div>
         <h3 style="view-transition-name:title-dubest-leads" data-fr="Dubest : des pistes qui arrivent seules" data-en="Dubest: leads that arrive on their own">Dubest : des pistes qui arrivent seules</h3>
         <p data-fr="Deux veilleurs pour un entrepreneur en rénovation : chaque demande du site devient une fiche client, et chaque appel d'offres public du territoire est classé avant sa date de fermeture." data-en="Two watchers for a renovation contractor: every website request becomes a client record, and every public tender in the territory is filed before its closing date.">Deux veilleurs pour un entrepreneur en rénovation : chaque demande du site devient une fiche client, et chaque appel d'offres public du territoire est classé avant sa date de fermeture.</p>
         <p class="example-num" data-fr="<b>14</b> appels d'offres repérés et classés en quatre semaines" data-en="<b>14</b> tenders found and filed in four weeks"><b>14</b> appels d'offres repérés et classés en quatre semaines</p>
         <span class="example-link" data-fr="Voir l'exemple →" data-en="See the example →">Voir l'exemple →</span>
       </a>
-      <a class="example-card gs-reveal" href="/examples/financement/" style="view-transition-name:card-financement">
+      <a class="example-card gs-reveal" href="/examples/financement/" data-aud="obnl pme" style="view-transition-name:card-financement">
         <div class="example-tag" data-fr="Financement · en usage" data-en="Funding · in use">Financement · en usage</div>
         <h3 style="view-transition-name:title-financement" data-fr="Du programme à la demande" data-en="From program to application">Du programme à la demande</h3>
         <p data-fr="Un veilleur repère chaque semaine les programmes qui conviennent à votre profil, prépare la demande à partir de vos documents et suit le dossier jusqu'à la décision. Vous signez et déposez." data-en="A weekly watcher finds the programs that fit your profile, drafts the application from your documents and tracks the file to the decision. You sign and submit.">Un veilleur repère chaque semaine les programmes qui conviennent à votre profil, prépare la demande à partir de vos documents et suit le dossier jusqu'à la décision. Vous signez et déposez.</p>
@@ -272,6 +277,21 @@
 </section>
 
 <!-- ====== AI ASSESSMENT SURVEY ====== -->
+<!-- ====== FINANCEMENT (live example: funding directory) ====== -->
+<section id="financement">
+  <div class="container">
+    <p class="eyebrow gs-reveal" data-fr="Un exemple que vous pouvez utiliser" data-en="An example you can use">Un exemple que vous pouvez utiliser</p>
+    <h2 class="gs-reveal" data-fr="Le financement offert près de chez vous." data-en="The funding available near you."
+      data-fr-obnl="Le financement offert aux OBNL près de chez vous." data-en-obnl="Funding available to non-profits near you."
+      data-fr-pme="Le financement offert aux PME près de chez vous." data-en-pme="Funding available to small businesses near you.">Le financement offert près de chez vous.</h2>
+    <p class="fdb-intro gs-reveal" data-fr="Programmes locaux, régionaux et québécois, relus sur leurs pages officielles et revérifiés chaque semaine par un veilleur que nous avons construit. Quand un programme paie un fournisseur ou un formateur, nous pouvons préparer la demande avec vous — vous la relisez, la signez et la déposez." data-en="Local, regional and Québec programs, read on their official pages and re-checked every week by a watcher we built. When a program pays a supplier or trainer, we can prepare the application with you — you review, sign and submit it.">Programmes locaux, régionaux et québécois, relus sur leurs pages officielles et revérifiés chaque semaine par un veilleur que nous avons construit. Quand un programme paie un fournisseur ou un formateur, nous pouvons préparer la demande avec vous — vous la relisez, la signez et la déposez.</p>
+    <div id="funding-db" class="fdb gs-reveal">
+      <noscript><p data-fr="Activez JavaScript pour parcourir le répertoire." data-en="Turn on JavaScript to browse the directory.">Activez JavaScript pour parcourir le répertoire.</p></noscript>
+    </div>
+    <p class="fdb-disclaimer"><span data-fr="Répertoire informatif, vérifié le" data-en="Information only, checked on">Répertoire informatif, vérifié le</span> <span id="funding-checked">21 décembre 2026</span>. <span data-fr="Les montants, dates et critères changent : confirmez toujours auprès du bailleur. Les programmes de la MRC visent le Haut-Saint-Laurent; d'autres MRC ont des fonds semblables. Choisir strAI comme fournisseur reste votre décision, et certains programmes demandent plus d'une soumission." data-en="Amounts, dates and criteria change: always confirm with the funder. MRC programs cover the Haut-Saint-Laurent; other MRCs have similar funds. Choosing strAI as your supplier is always your decision, and some programs require more than one quote.">Les montants, dates et critères changent : confirmez toujours auprès du bailleur. Les programmes de la MRC visent le Haut-Saint-Laurent; d'autres MRC ont des fonds semblables. Choisir strAI comme fournisseur reste votre décision, et certains programmes demandent plus d'une soumission.</span> <a href="/examples/financement/" data-fr="Comment ce veilleur fonctionne →" data-en="How this watcher works →">Comment ce veilleur fonctionne →</a></p>
+  </div>
+</section>
+
 <section id="assessment">
   <div class="container">
     <div class="assessment-wrap">
@@ -506,9 +526,9 @@
           data-en="Consistent communications, without starting from zero.">
           Des communications cohérentes, sans repartir de zéro.
         </p>
-        <div class="forfait-price" data-fr="478 $" data-en="$478">478 $</div>
-        <div class="forfait-obnl" data-fr="pour les OBNL · mise en place unique" data-en="for nonprofits · one-time setup">pour les OBNL · mise en place unique</div>
-        <div class="forfait-note" data-fr="Tarif régulier : 597 $" data-en="Regular price: $597">Tarif régulier : 597 $</div>
+        <div class="forfait-price" data-fr="478 $" data-en="$478" data-fr-pme="597 $" data-en-pme="$597">478 $</div>
+        <div class="forfait-obnl" data-fr="pour les OBNL · mise en place unique" data-en="for nonprofits · one-time setup" data-fr-pme="mise en place unique" data-en-pme="one-time setup">pour les OBNL · mise en place unique</div>
+        <div class="forfait-note" data-fr="Tarif régulier : 597 $" data-en="Regular price: $597" data-fr-pme="Tarif OBNL : 478 $ (20 % de rabais)" data-en-pme="Non-profit price: $478 (20% off)">Tarif régulier : 597 $</div>
         <hr class="f-divider">
         <div class="f-feat"><span class="f-check">&#10003;</span><span data-fr="Fichier de connaissances organisationnelles construit" data-en="Organizational knowledge file built">Fichier de connaissances organisationnelles construit</span></div>
         <div class="f-feat"><span class="f-check">&#10003;</span><span data-fr="Claude configuré avec les informations, instructions et modèles approuvés par votre organisation" data-en="Claude configured with your organization's approved information, instructions, and templates">Claude configuré avec les informations, instructions et modèles approuvés par votre organisation</span></div>
@@ -529,9 +549,9 @@
           data-en="Grants and reports prepared faster.">
           Des subventions et des rapports préparés plus rapidement.
         </p>
-        <div class="forfait-price" data-fr="958 $" data-en="$958">958 $</div>
-        <div class="forfait-obnl" data-fr="pour les OBNL · mise en place unique" data-en="for nonprofits · one-time setup">pour les OBNL · mise en place unique</div>
-        <div class="forfait-note" data-fr="Tarif régulier : 1 197 $" data-en="Regular price: $1,197">Tarif régulier : 1 197 $</div>
+        <div class="forfait-price" data-fr="958 $" data-en="$958" data-fr-pme="1 197 $" data-en-pme="$1,197">958 $</div>
+        <div class="forfait-obnl" data-fr="pour les OBNL · mise en place unique" data-en="for nonprofits · one-time setup" data-fr-pme="mise en place unique" data-en-pme="one-time setup">pour les OBNL · mise en place unique</div>
+        <div class="forfait-note" data-fr="Tarif régulier : 1 197 $" data-en="Regular price: $1,197" data-fr-pme="Tarif OBNL : 958 $ (20 % de rabais)" data-en-pme="Non-profit price: $958 (20% off)">Tarif régulier : 1 197 $</div>
         <hr class="f-divider">
         <div class="f-feat"><span class="f-check">&#10003;</span><span data-fr="Tout le forfait Ancrage" data-en="Everything in Ancrage">Tout le forfait Ancrage</span></div>
         <div class="f-feat"><span class="f-check">&#10003;</span><span data-fr="Système de rédaction de subventions — premier jet structuré à partir de vos informations, validation finale par votre équipe" data-en="Grant writing system — structured first drafts from your existing information, final review by your team">Système de rédaction de subventions — premier jet structuré à partir de vos informations, validation finale par votre équipe</span></div>
@@ -552,9 +572,9 @@
           data-en="Several recurring processes organized in one system.">
           Plusieurs processus récurrents organisés dans un même système.
         </p>
-        <div class="forfait-price" data-fr="1 758 $" data-en="$1,758">1 758 $</div>
-        <div class="forfait-obnl" data-fr="pour les OBNL · mise en place unique" data-en="for nonprofits · one-time setup">pour les OBNL · mise en place unique</div>
-        <div class="forfait-note" data-fr="Tarif régulier : 2 197 $" data-en="Regular price: $2,197">Tarif régulier : 2 197 $</div>
+        <div class="forfait-price" data-fr="1 758 $" data-en="$1,758" data-fr-pme="2 197 $" data-en-pme="$2,197">1 758 $</div>
+        <div class="forfait-obnl" data-fr="pour les OBNL · mise en place unique" data-en="for nonprofits · one-time setup" data-fr-pme="mise en place unique" data-en-pme="one-time setup">pour les OBNL · mise en place unique</div>
+        <div class="forfait-note" data-fr="Tarif régulier : 2 197 $" data-en="Regular price: $2,197" data-fr-pme="Tarif OBNL : 1 758 $ (20 % de rabais)" data-en-pme="Non-profit price: $1,758 (20% off)">Tarif régulier : 2 197 $</div>
         <hr class="f-divider">
         <div class="f-feat"><span class="f-check">&#10003;</span><span data-fr="Tout le forfait Momentum" data-en="Everything in Momentum">Tout le forfait Momentum</span></div>
         <div class="f-feat"><span class="f-check">&#10003;</span><span data-fr="Automatisation de la coordination des bénévoles" data-en="Volunteer coordination automation">Automatisation de la coordination des bénévoles</span></div>
@@ -576,8 +596,8 @@
           <svg viewBox="0 0 24 24"><path d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
         </div>
         <div class="ret-name">Maintien</div>
-        <div class="ret-price" data-fr="102 $/mois" data-en="$102/mo">102 $/mois</div>
-        <div class="ret-obnl" data-fr="pour les OBNL · clients Ancrage · régulier 127 $/mois" data-en="for nonprofits · Ancrage clients · regular $127/mo">pour les OBNL · clients Ancrage · régulier 127 $/mois</div>
+        <div class="ret-price" data-fr="102 $/mois" data-en="$102/mo" data-fr-pme="127 $/mois" data-en-pme="$127/mo">102 $/mois</div>
+        <div class="ret-obnl" data-fr="pour les OBNL · clients Ancrage · régulier 127 $/mois" data-en="for nonprofits · Ancrage clients · regular $127/mo" data-fr-pme="clients Ancrage · OBNL 102 $/mois" data-en-pme="Ancrage clients · non-profits $102/mo">pour les OBNL · clients Ancrage · régulier 127 $/mois</div>
         <div class="ret-desc" data-fr="Fichier de connaissances mis à jour · Mises à jour des outils · Soutien par courriel · 1 nouveau modèle par trimestre" data-en="Knowledge file updated · Tool updates · Email support · 1 new template per quarter">Fichier de connaissances mis à jour · Mises à jour des outils · Soutien par courriel · 1 nouveau modèle par trimestre</div>
       </div>
       <div class="retainer gs-reveal">
@@ -585,8 +605,8 @@
           <svg viewBox="0 0 24 24"><path d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"/></svg>
         </div>
         <div class="ret-name">Évolution</div>
-        <div class="ret-price" data-fr="182 $/mois" data-en="$182/mo">182 $/mois</div>
-        <div class="ret-obnl" data-fr="pour les OBNL · clients Momentum et Autonomie · régulier 227 $/mois" data-en="for nonprofits · Momentum and Autonomie clients · regular $227/mo">pour les OBNL · clients Momentum et Autonomie · régulier 227 $/mois</div>
+        <div class="ret-price" data-fr="182 $/mois" data-en="$182/mo" data-fr-pme="227 $/mois" data-en-pme="$227/mo">182 $/mois</div>
+        <div class="ret-obnl" data-fr="pour les OBNL · clients Momentum et Autonomie · régulier 227 $/mois" data-en="for nonprofits · Momentum and Autonomie clients · regular $227/mo" data-fr-pme="clients Momentum et Autonomie · OBNL 182 $/mois" data-en-pme="Momentum and Autonomie clients · non-profits $182/mo">pour les OBNL · clients Momentum et Autonomie · régulier 227 $/mois</div>
         <div class="ret-desc" data-fr="Tout le forfait Maintien, plus un appel de planification mensuel · Nouvelle automatisation par trimestre · Suivi des dates limites de subvention · Soutien prioritaire" data-en="Everything in Maintien, plus a monthly planning call · New automation per quarter · Grant deadline tracking · Priority support">Tout le forfait Maintien, plus un appel de planification mensuel · Nouvelle automatisation par trimestre · Suivi des dates limites de subvention · Soutien prioritaire</div>
       </div>
     </div>
@@ -689,6 +709,7 @@
               <option value="autonomie" data-fr="Autonomie — Processus organisationnels reliés" data-en="Autonomie — Connected organizational processes">Autonomie — Processus organisationnels reliés</option>
               <option value="cours1" data-fr="Cours 1 — Fondations IA (345 $)" data-en="Course 1 — AI Foundations ($345)">Cours 1 — Fondations IA (345 $)</option>
               <option value="cours2" data-fr="Cours 2 — Bâtir votre système (dès 495 $)" data-en="Course 2 — Building Your System (from $495)">Cours 2 — Bâtir votre système (dès 495 $)</option>
+              <option value="financement" data-fr="Demande de financement préparée par strAI" data-en="Funding application prepared by strAI">Demande de financement préparée par strAI</option>
               <option value="discovery" data-fr="Appel découverte (gratuit)" data-en="Discovery call (free)">Appel découverte (gratuit)</option>
               <option value="other" data-fr="Autre / Pas encore sûr" data-en="Other / Not sure yet">Autre / Pas encore sûr</option>
             </select>
@@ -739,6 +760,8 @@
 <div id="dog-egg" aria-hidden="true">&#x1F415;</div>
 
 <script src="/assets/app.js" defer></script>
+<script src="/assets/funding-data.js" defer></script>
+<script src="/assets/funding.js" defer></script>
 <script src="/assets/survey.js" defer></script>
 </body>
 </html>
